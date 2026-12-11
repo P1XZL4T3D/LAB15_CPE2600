@@ -1,0 +1,18 @@
+# Compiled executables
+/server
+/client
+
+# Build artifacts
+*.o
+*.d
+
+# Local chat logs
+*.log
+
+# Editor and temporary files
+.vscode/
+*.swp
+*~
+.DS_Store
+core
+core.*
